@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineFlix</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/jpeg;base64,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">
+  </head>
+  <body>
+    <!-- MENU ---- -->
+    <div class="navbar navbar-dark bg-dark mb-0 sticky-top">
+      <div class="container-fluid">
+        <span class="navbar-brand mb-0 h1">
+          <i class="bi bi-film"></i>
+          CineFlix
+        </span>
+        <div class="d-flex gap-2">
+          <span class="userLogged text-white h2"></span>
+            <!-- Button trigger modal -->
+            <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#modalAdd">
+              <i class="bi bi-plus-circle"></i>
+              Agregar Pelicula
+            </button>
+            <button id="btnEntrar"class="btn btn-primary">Entrar</button>
+            <button id="btnSalir" class="btn btn-danger" style="display: none;">Salir</button>
+        </div>
+      </div>
+    </div>
+
+    
+    <!-- Login REGISTER ---- -->
+     
+     <div id="loginSection" class="login-container">
+        <div class="login-card">
+            <h2 class="text-center mb-4"> <i class="bi bi-film"></i> CineFlix</h2>
+            <!-- TABS de login y registro -->
+             <ul class="nav nav-tabs mb-4" id="authTabs" role="tablist">
+                <li class="nav-item">
+                     <button data-bs-target="#login" data-bs-toggle="tab" type="button" role="tab" id="login-tab" class="nav-link active">Login</button>
+                </li>
+                <li class="nav-item">
+                     <button data-bs-target="#register" data-bs-toggle="tab" type="button" role="tab" id="register-tab" class="nav-link">Register</button>
+                </li>
+               </ul>
+               <!-- contenido de login y registro -->
+               <div class="tab-content">
+                    <div class="tab-pane fade show active" id="login" role="tabpanel">
+                     <form id="formLogin">
+                          <div class="mb-3">
+                            <label for="inputUser" class="form-label">Usuario</label>
+                            <input required placeholder="Ingrese Usuario" type="text" class="form-control" id="inputUser">
+                          </div>
+                          <div class="mb-3">
+                            <label for="inputPassword" class="form-label">Password</label>
+                            <input required placeholder="Ingrese contraseña" type="password" class="form-control" id="inputPassword">
+                          </div>
+                          <button type="submit" class="btn btn-primary w-100">Ingresar</button>
+                        </form>
+                    </div>
+                    <div class="tab-pane fade" id="register" role="tabpanel">
+                       <form id="formRegister">
+                          <div class="mb-3">
+                            <label for="inputNombre" class="form-label">Nombre Completo</label>
+                            <input required placeholder="Tu nombre completo" type="text" class="form-control" id="inputNombre">
+                          </div>
+                          <div class="mb-3">
+                            <label for="inputEmail" class="form-label">Email</label>
+                            <input required placeholder="Tu @email" type="email" class="form-control" id="inputEmail">
+                          </div>
+                          <div class="mb-3">
+                            <label for="inputUserReg" class="form-label">Usuario</label>
+                            <input required placeholder="Nombre de usuario unico" type="text" class="form-control" id="inputUserReg">
+                          </div>
+                          <div class="mb-3">
+                            <label for="inputPasswordReg" class="form-label">Password</label>
+                            <input required placeholder="Minimo 6 caracteres" type="password" class="form-control" id="inputPasswordReg">
+                            <small class="text-muted">Debes tener al menos 6 caracteres</small>
+                          </div>
+                          <div class="mb-3">
+                            <label for="inputconfirmPassword" class="form-label">Confirmar Password</label>
+                            <input required type="password" class="form-control" id="inputconfirmPassword">
+                          </div>
+                          <button type="submit" class="btn btn-success w-100">Crear Cuenta</button>
+                        </form>
+                        
+                    </div>
+              </div>
+
+        </div>
+
+     </div>
+            <!-- sesion dashboard---- -->
+            <div id="mainContent" style="display: none;">
+              
+              <!-- ===== CARRUSEL DE PELICULAS -->
+               <div class="container my-4">
+                <h4 class="mb-3">Peliculas Recientes</h4>
+                <div id="sliderPeliculas" class="slider-container">
+                    <button class="slider-btn prev" onclick="scrollSlider(-1)" >(<)</button>
+                    <div id="carruselMovies" class="carrusel-movies">
+                      <!-- aqui van las peliculas dinamicamente -->
+                    </div>
+                    <button class="slider-btn next" onclick="scrollSlider(1)" >(>)</button>
+                </div>
+
+               </div>
+               
+              <!-- ===== FILTROS DE PELICULAS -->
+               <div class="container my-4">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <input placeholder="Buscar Pelicula...." type="text" id="inputBuscar" class="form-control">
+                  </div>
+                  <div class="col-md-6">
+                    <select class="form-select" id="selectGenero">
+                      <option value="">Todos los Generos</option>
+                      <option value="Accion">Accion</option>
+                      <option value="Drama">Drama</option>
+                      <option value="Comedia">Comedia</option>
+                      <option value="Ciencia Ficcion">Ciencia Ficcion</option>
+                      <option value="Aventura">Aventura</option>
+                      <option value="Animado">Animado</option>
+                      <option value="Miedo">Miedo</option>
+                     
+                    </select>
+                  </div>
+
+                </div>
+
+               </div>
+
+              <!-- ===== GIRO DE PELICULAS -->
+              <div class="container my-4">
+                <h4 class="mb-3">Todas las peliculas</h4>
+                <div id="gridPeliculas" class="row g-4">
+                  <!-- == aqui van las peliculas dinamicamente -->
+                </div>
+                <div id="sinResultados" class="alert alert-info text-center" style="display: none;">
+                    <i class="bi bi-search"></i> No se encontraron peliculas.
+
+                </div>
+              </div>
+            </div>
+
+                      <!--- --------MODAL AGREGAR PELICULS ----------------->
+          <div class="modal fade" id="modalAdd" tabindex="-1" aria-labelledby="modalAddLabel" aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h1 class="modal-title fs-5" id="modalAddLabel">Agregar Pelicula</h1>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                  <form id="formPelicula">
+                          <div class="mb-3">
+                            <label for="inputTitulo" class="form-label">Titulo </label>
+                            <input required type="text" class="form-control" id="inputTitulo">
+                          </div>
+                          <div class="mb-3">
+                            <label for="inputGenero" class="form-label">Genero</label>
+                           <select class="form-select" name="genero" id="inputGenero">
+                              <option value="">Selecione Genero</option>
+                              <option value="Accion">Accion</option>
+                              <option value="Drama">Drama</option>
+                              <option value="Ciencia Ficcion">Ciencia Ficcion</option>
+                              <option value="Terror">Terror</option>
+                              <option value="Miedo">Miedo</option>
+                              <option value="Comedia">Comedia</option>
+                              <option value="Aventura">Aventura</option>
+                              <option value="Animado">Animado</option>
+                           </select>
+                          </div>
+                          <div class="mb-3">
+                            <label for="inputDirector" class="form-label">Director</label>
+                            <input type="text" class="form-control" id="inputDirector" required>
+                          </div>
+                          <div class="mb-3">
+                            <label for="inputAño" class="form-label">Año</label>
+                            <input type="number" class="form-control" id="inputAño" min="1900" required>
+                          </div>
+                          <div class="mb-3">
+                            <label for="inputCalificacion" class="form-label">Calificacion (1-10)</label>
+                            <input type="number" class="form-control" id="inputCalificacion" min="1" max="10" step="0.1" required>
+                          </div>
+                          <div class="mb-3">
+                            <label for="inputDescripcion" class="form-label">Descripcion</label>
+                           <textarea class="form-control" id="inputDescripcion" rows="3" required></textarea>
+                          </div>
+                          <div class="mb-3">
+                            <label for="inputImagen" class="form-label">URL de imagen</label>
+                            <input type="url" class="form-control" id="inputImagen" required>
+                          </div>
+                        </form>
+                </div>
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                  <button type="button" class="btn btn-primary" id="btnGuardarPelicula">Guardar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- ===== MODAL DATELLES -->
+           <!-- Modal -->
+              <div class="modal fade" id="modalDetalles" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                <div class="modal-dialog">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h1 class="modal-title fs-5" id="detallesTitulo"></h1>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                      <div class="row">
+                        <div class="col-md-5">
+                           <img id="detallesImagen" src="" class="img-fluid rounded">
+                        </div>
+                        <div class="col-md-7">
+                           <p><b>Genero:</b><span id="detallesGenero"></span></p>
+                           <p><b>Director:</b><span id="detallesDirector"></span></p>
+                           <p><b>Año:</b><span id="detallesAno"></span></p>
+                           <p><b>Calificacion:</b><span id="detallesCalificacion"></span>⭐ </p>
+                           <p><b>Descripcion:</b><span id="detallesDescripcion"></span></p>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="modal-footer">
+                      <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+    <script src="localstorage.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
